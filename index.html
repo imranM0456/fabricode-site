@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fabricode – Azure security review readiness for SaaS startups</title>
-<meta name="description" content="Get your Azure ready for customer security reviews. Fixed-price review, fixes, vulnerability management and monthly managed Azure for SaaS startups.">
+<meta name="description" content="Fixed-price, read-only Azure security review for SaaS startups facing a customer security review.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -83,10 +83,10 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
     <div class="wrap">
       <div>
         <h1>Get ready for your customer’s security review.</h1>
-        <p class="lead">We fix your Azure setup and keep it in shape, for SaaS startups without a full-time platform engineer.</p>
+        <p class="lead">Azure shows you the warnings. We tell you what matters, help you fix it and explain it to your customer.</p>
         <div class="actions">
-          <a class="btn" href="#review">Start with a review</a>
-          <a class="btn ghost" href="#pricing">See pricing</a>
+          <a class="btn" href="#contact">Ask for a review</a>
+          <a class="btn ghost" href="#review">What you get</a>
         </div>
       </div>
       <svg class="hub" viewBox="0 0 400 340" role="img" aria-label="Hub-and-spoke Azure network: a central hub connected to four spokes">
@@ -106,17 +106,13 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
 
   <section class="band" id="services">
     <div class="wrap">
-      <h2>What gets handled</h2>
-      <p class="sub">The infrastructure work small teams don't have time for, and shouldn't get wrong.</p>
+      <h2>What we check</h2>
+      <p class="sub">For SaaS startups on Azure without a dedicated cloud or security team.</p>
       <ul class="areas">
-        <li><b>Azure architecture and networking</b><span>Hub-and-spoke design, subnets, NSGs, connectivity.</span></li>
-        <li><b>Private Endpoints and Private DNS</b><span>Private access to your data services, with name resolution that works.</span></li>
-        <li><b>CI/CD and deployment automation</b><span>Pipelines that ship reliably, with OIDC instead of stored secrets.</span></li>
-        <li><b>Kubernetes and AKS</b><span>Cluster setup, upgrades, scaling and troubleshooting.</span></li>
-        <li><b>Terraform and infrastructure as code</b><span>Everything in version control, reviewable and repeatable.</span></li>
-        <li><b>Azure security and identity</b><span>Access reviews, least privilege, Entra ID and hybrid identity.</span></li>
-        <li><b>Vulnerability management</b><span>Scan cloud and app dependencies, rank the findings, fix what matters and report monthly.</span></li>
-        <li><b>Cost optimisation and operational support</b><span>Budgets, alerts and monthly savings reviews.</span></li>
+        <li><b>Identity</b><span>Who has access, who has too much, and whether MFA is enforced.</span></li>
+        <li><b>Network</b><span>What is open to the internet, and whether it needs to be.</span></li>
+        <li><b>Secrets and backups</b><span>Where keys are kept, and whether a restore has been proven.</span></li>
+        <li><b>Vulnerabilities and logging</b><span>Known weaknesses, ranked, and whether you would notice a problem.</span></li>
       </ul>
     </div>
   </section>
@@ -124,109 +120,74 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
   <section id="team">
     <div class="wrap">
       <h2>Who runs it</h2>
-      <p class="sub">A senior engineer who knows your environment.</p>
+      <p class="sub">A team of senior engineers who know your environment.</p>
       <ul class="areas">
         <li><b>Azure lead</b><span>15 years in cloud and DevOps engineering. AZ-305 and RHCSA certified.</span></li>
-        <li><b>Documented, not memorised</b><span>Everything is documented and in Terraform, so your setup never depends on one person's memory.</span></li>
       </ul>
     </div>
   </section>
 
   <section id="review">
     <div class="wrap">
-      <h2>Start with a security review</h2>
-      <p class="sub">Fixed price, agreed up front. We check identity, network access, secrets, backups, logging and known vulnerabilities, then give you a ranked fix list and evidence notes for your customer’s questionnaire.</p>
-      <a class="btn" href="#contact">Ask for a quote</a>
+      <h2>What you get</h2>
+      <p class="sub">Read-only review, delivered in 5 business days from receiving access.</p>
+      <ul class="areas">
+        <li><b>Ranked findings</b><span>Each with evidence, risk, fix and effort.</span></li>
+        <li><b>30-day fix plan</b><span>What to do first.</span></li>
+        <li><b>Walkthrough</b><span>60 minutes with your team (Standard and Plus).</span></li>
+        <li><b>Evidence notes</b><span>To help you answer your customer’s questionnaire (Standard and Plus).</span></li>
+      </ul>
     </div>
   </section>
 
-  <section class="band" id="pricing">
+
+  <section id="pricing">
     <div class="wrap">
       <h2>Pricing</h2>
-      <p class="sub">Fixed monthly fee plus a one-time onboarding fee to audit and set up your environment. Prices in USD.</p>
+      <p class="sub">One-off, fixed price, confirmed before work starts.</p>
       <div class="plans">
         <article class="plan">
-          <h3>Startup Essentials</h3>
-          <div class="price">$499<small> /month</small></div>
-          <div class="setup">$500 one-time setup</div>
-          <p class="for">Small startups and early-stage SaaS businesses.</p>
-          <ul>
-            <li>Basic Azure infrastructure monitoring</li>
-            <li>Cost and budget alerts</li>
-            <li>Backup configuration checks</li>
-            <li>Monthly infrastructure health report</li>
-            <li>Up to 4 hours of routine support per month</li>
-          </ul>
-          <a class="btn ghost" href="mailto:YOUR_EMAIL@YOUR_DOMAIN?subject=Startup%20Essentials">Choose Essentials</a>
+          <h3>Essential</h3>
+          <div class="price"><small>from </small>AUD 950</div>
+          <ul><li>1 subscription</li><li>Ranked findings</li><li>30-day fix plan</li></ul>
+          <a class="btn ghost" href="#contact">Choose Essential</a>
         </article>
         <article class="plan rec">
-          <span class="tag">Recommended</span>
-          <h3>Startup Growth</h3>
-          <div class="price">$999<small> /month</small></div>
-          <div class="setup">$1,000 one-time setup</div>
-          <p class="for">Startups with active applications and development teams.</p>
-          <ul>
-            <li>Everything in Essentials</li>
-            <li>CI/CD pipeline management</li>
-            <li>Terraform infrastructure management</li>
-            <li>Security and access reviews</li>
-            <li>Monthly vulnerability scan, ranked findings and report</li>
-            <li>Deployment troubleshooting</li>
-            <li>Monthly optimisation review</li>
-            <li>Up to 10 hours of routine engineering support</li>
-          </ul>
-          <a class="btn" href="mailto:YOUR_EMAIL@YOUR_DOMAIN?subject=Startup%20Growth">Choose Growth</a>
+          <h3>Standard</h3>
+          <div class="price"><small>from </small>AUD 1,900</div>
+          <ul><li>Up to 2 subscriptions</li><li>Pipeline review</li><li>Walkthrough and evidence notes</li></ul>
+          <a class="btn" href="#contact">Choose Standard</a>
         </article>
         <article class="plan">
-          <h3>Startup Platform</h3>
-          <div class="price">$1,999<small> /month</small></div>
-          <div class="setup">$2,000 one-time setup</div>
-          <p class="for">Growing SaaS and AI businesses.</p>
-          <ul>
-            <li>Everything in Growth</li>
-            <li>AKS/Kubernetes support</li>
-            <li>Advanced monitoring and alerting</li>
-            <li>Disaster recovery planning</li>
-            <li>Architecture improvements</li>
-            <li>Priority business-hours support</li>
-            <li>Up to 20 hours of routine engineering support</li>
-          </ul>
-          <a class="btn ghost" href="mailto:YOUR_EMAIL@YOUR_DOMAIN?subject=Startup%20Platform">Choose Platform</a>
+          <h3>Plus</h3>
+          <div class="price"><small>from </small>AUD 4,500</div>
+          <ul><li>Everything in Standard</li><li>Up to 3 days of fixes</li><li>Rescan after fixes</li></ul>
+          <a class="btn ghost" href="#contact">Choose Plus</a>
         </article>
-      </div>
-
-      <div class="terms">
-        <h3>Terms</h3>
-        <ul>
-          <li>Month-to-month. Cancel with 30 days' notice.</li>
-          <li>Vulnerability fixes count toward your plan’s hours.</li>
-          <li>Support hours don't roll over. Extra hours are $110/hr, agreed before work starts.</li>
-          <li>Support hours: Sunday to Thursday, 9:00–17:00 AST (UTC+3). First response within 1 business day.</li>
-          <li>Not included: out-of-hours incidents, application code debugging, non-Azure clouds, penetration testing, certification audits, a guaranteed review outcome, and your Azure spend itself.</li>
-        </ul>
       </div>
     </div>
   </section>
 
-  <section>
+  <section class="band">
     <div class="wrap">
-      <h2>How it starts</h2>
-      <p class="sub">The one-time setup fee covers the first month of groundwork.</p>
+      <h2>How it works</h2>
+      <p class="sub">Fixes beyond Plus and monthly support are quoted separately.</p>
       <ol class="steps">
-        <li><b>Intro call</b>We talk through your stack, team and what keeps breaking.</li>
-        <li><b>Onboarding</b>You get an audit report, monitoring and alerts live, and your environment documented.</li>
-        <li><b>Monthly service</b>Ongoing support within your plan's hours, plus a monthly report.</li>
+        <li><b>Intro call</b>We talk through your stack and your customer’s questions.</li>
+        <li><b>Review</b>You give read-only access. The review changes nothing. Plus fixes are agreed with you first.</li>
+        <li><b>Results</b>You get the findings, the fix plan and a walkthrough.</li>
       </ol>
+      <p class="sub">Not included: penetration testing, certification or audit opinions, a guaranteed review outcome, and 24/7 incident response.</p>
     </div>
   </section>
 
   <section class="cta" id="contact">
     <div class="wrap">
       <h2>Talk to an engineer, not a sales team.</h2>
-      <p>Tell us what you run on Azure and where it hurts. We'll reply with which plan fits, or whether you need one at all.</p>
+      <p>Tell us what you run on Azure and what your customer is asking for. We’ll tell you whether a review will help.</p>
       <div class="actions">
         <a class="btn" href="https://YOUR_BOOKING_LINK">Book a 20-minute intro call</a>
-        <a class="btn ghost" href="mailto:YOUR_EMAIL@YOUR_DOMAIN?subject=Managed%20Azure%20enquiry">Email us</a>
+        <a class="btn ghost" href="mailto:YOUR_EMAIL@YOUR_DOMAIN?subject=Azure%20security%20review">Email us</a>
       </div>
     </div>
   </section>
