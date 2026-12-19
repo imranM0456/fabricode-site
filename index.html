@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fabricode – Azure security review readiness for SaaS startups</title>
-<meta name="description" content="Get your Azure ready for customer security reviews. Fixed-price review, fixes, vulnerability management and monthly managed Azure for SaaS startups.">
+<meta name="description" content="Get your Azure and private cloud ready for customer security reviews. Fixed-price review, fixes, vulnerability management, patch compliance reporting and monthly managed Azure for SaaS startups.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -83,7 +83,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
     <div class="wrap">
       <div>
         <h1>Get ready for your customer’s security review.</h1>
-        <p class="lead">We fix your Azure setup and keep it in shape, for SaaS startups without a full-time platform engineer.</p>
+        <p class="lead">We fix your Azure and private cloud setup, including Red Hat servers, and keep it in shape, for SaaS startups without a full-time platform engineer.</p>
         <div class="actions">
           <a class="btn" href="#review">Start with a review</a>
           <a class="btn ghost" href="#pricing">See pricing</a>
@@ -113,9 +113,11 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
         <li><b>Private Endpoints and Private DNS</b><span>Private access to your data services, with name resolution that works.</span></li>
         <li><b>CI/CD and deployment automation</b><span>Pipelines that ship reliably, with OIDC instead of stored secrets.</span></li>
         <li><b>Kubernetes and AKS</b><span>Cluster setup, upgrades, scaling and troubleshooting.</span></li>
+        <li><b>Private cloud and Red Hat servers</b><span>Red Hat Enterprise Linux and other VMs in private clouds or data centres: patching, monitoring and documentation, connected to Azure.</span></li>
         <li><b>Terraform and infrastructure as code</b><span>Everything in version control, reviewable and repeatable.</span></li>
         <li><b>Azure security and identity</b><span>Access reviews, least privilege, Entra ID and hybrid identity.</span></li>
         <li><b>Vulnerability management</b><span>Scan cloud and app dependencies, rank the findings, fix what matters and report monthly.</span></li>
+        <li><b>Patch compliance and reporting</b><span>See which servers are patched, which are not and which nobody manages, with a monthly report for leadership.</span></li>
         <li><b>Cost optimisation and operational support</b><span>Budgets, alerts and monthly savings reviews.</span></li>
       </ul>
     </div>
@@ -124,9 +126,12 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
   <section id="team">
     <div class="wrap">
       <h2>Who runs it</h2>
-      <p class="sub">A senior engineer who knows your environment.</p>
+      <p class="sub">A senior team of cloud and infrastructure engineers with long experience, including work with Australian organisations.</p>
       <ul class="areas">
-        <li><b>Azure lead</b><span>15 years in cloud and DevOps engineering. AZ-305 and RHCSA certified.</span></li>
+        <li><b>Azure lead</b><span>Designs and runs your Azure environment. 15 years in cloud and DevOps engineering. AZ-305 and RHCSA certified.</span></li>
+        <li><b>Azure architect</b><span>Reviews designs and major changes before they go live, so no one person's judgement is the only check.</span></li>
+        <li><b>Security and vulnerability engineer</b><span>Runs scans and patch compliance reporting, and turns the findings into a ranked fix list.</span></li>
+        <li><b>Australian experience</b><span>We have worked inside Australian organisations, so we know the security questionnaires, the Essential Eight and the procurement your customers use.</span></li>
         <li><b>Documented, not memorised</b><span>Everything is documented and in Terraform, so your setup never depends on one person's memory.</span></li>
       </ul>
     </div>
@@ -148,7 +153,23 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
         <li><b>Azure foundation</b><span>A right-sized landing zone: management groups, guardrail policies, network baseline, central logging and Terraform pipelines with OIDC.</span></li>
         <li><b>Private AI setup</b><span>Azure OpenAI and AI Search off the public internet, with private endpoints, DNS, managed identity and least-privilege access.</span></li>
       </ul>
-      <p class="sub" style="margin:24px 0">Not included: Azure consumption costs, application code changes, prompt-injection testing and compliance certification.</p>
+      <p class="sub" style="margin:24px 0">Not included: Azure costs, application code changes, prompt-injection testing and compliance certification.</p>
+      <a class="btn" href="#contact">Ask for a quote</a>
+    </div>
+  </section>
+
+  <section id="patching">
+    <div class="wrap">
+      <h2>Patch compliance and executive reporting</h2>
+      <p class="sub">Know which servers are patched, which are not and which nobody is managing. Add it to any monthly plan, or take it on its own.</p>
+      <ul class="areas">
+        <li><b>Compliance report</b><span>Every Azure VM and Azure Arc-enabled server, including Red Hat and other Linux and Windows, marked compliant, non-compliant or unmanaged, with patch age by operating system.</span></li>
+        <li><b>Monthly report for leadership</b><span>One page in plain English: where you stand, the change since last month and the top risks to fix first.</span></li>
+        <li><b>Essential Eight patching controls</b><span>Your results mapped to the two Essential Eight patching strategies, patch applications and patch operating systems, with an indicative maturity level.</span></li>
+        <li><b>Linked to vulnerability findings</b><span>Scan results tied to the machines that still need patches, so the fixes with the biggest effect come first.</span></li>
+        <li><b>Managed patching (optional)</b><span>Updates applied in agreed change windows: test machines first, your approval before production, and a backup and rollback plan in place.</span></li>
+      </ul>
+      <p class="sub" style="margin:24px 0">Priced per server per month, with a monthly minimum. We count your servers first, then send a fixed quote. The indicative maturity level is a reporting aid, not an Essential Eight assessment or certification.</p>
       <a class="btn" href="#contact">Ask for a quote</a>
     </div>
   </section>
@@ -156,7 +177,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
   <section class="band" id="pricing">
     <div class="wrap">
       <h2>Pricing</h2>
-      <p class="sub">Fixed monthly fee plus a one-time onboarding fee to audit and set up your environment. Prices in USD.</p>
+      <p class="sub">Fixed monthly fee plus a one-time onboarding fee to audit and set up your environment. Prices in USD. Patch compliance and executive reporting is an optional add-on, quoted per server.</p>
       <div class="plans">
         <article class="plan">
           <h3>Startup Essentials</h3>
@@ -215,7 +236,9 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
           <li>Vulnerability fixes count toward your plan’s hours.</li>
           <li>Support hours don't roll over. Extra hours are $110/hr, agreed before work starts.</li>
           <li>Support hours: Sunday to Thursday, 9:00–17:00 AST (UTC+3). First response within 1 business day.</li>
-          <li>Not included: out-of-hours incidents, application code debugging, non-Azure clouds, penetration testing, certification audits, a guaranteed review outcome, and your Azure spend itself.</li>
+          <li>The patch compliance and executive reporting add-on is quoted separately from the monthly plans and covers servers enrolled in the agreed tooling.</li>
+          <li>Production patching happens only in an agreed change window, with your approval and a recent backup.</li>
+          <li>Not included: out-of-hours incidents, application code debugging, AWS and Google Cloud, hardware and data-centre operations, penetration testing, certification audits, formal Essential Eight assessments, a guaranteed review outcome, and your Azure spend itself.</li>
         </ul>
       </div>
     </div>
@@ -236,7 +259,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
   <section class="cta" id="contact">
     <div class="wrap">
       <h2>Talk to an engineer, not a sales team.</h2>
-      <p>Tell us what you run on Azure and where it hurts. We'll reply with which plan fits, or whether you need one at all.</p>
+      <p>Tell us what you run on Azure or in your private cloud and where it hurts. We'll reply with which plan fits, or whether you need one at all.</p>
       <div class="actions">
         <a class="btn" href="https://YOUR_BOOKING_LINK">Book a 20-minute intro call</a>
         <a class="btn ghost" href="mailto:YOUR_EMAIL@YOUR_DOMAIN?subject=Managed%20Azure%20enquiry">Email us</a>
